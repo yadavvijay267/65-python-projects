@@ -1,0 +1,5 @@
+pandas
+numpy
+matplotlib
+# optional, only for fetch_live.py:
+# pytrends

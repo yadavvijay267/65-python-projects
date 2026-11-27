@@ -1,0 +1,21 @@
+import pandas as pd
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+df=pd.read_csv("QueryResults.csv", names=["DATE","TAG","POSTS"], header=0)
+print(df.head()); print(df.shape); print(df.count())
+print("Posts per tag:\n", df.groupby("TAG")["POSTS"].sum())
+print("Earliest / latest date:", df["DATE"].min(), df["DATE"].max())
+df["DATE"]=pd.to_datetime(df["DATE"])
+pivot=df.pivot(index="DATE", columns="TAG", values="POSTS")
+print(pivot.head()); pivot.to_csv("pivot.csv")
+smooth=pivot.rolling(window=6).mean()
+plt.figure(figsize=(12,6))
+for col in pivot.columns: plt.plot(pivot.index, pivot[col], label=col)
+plt.xlabel("Date"); plt.ylabel("Posts"); plt.title("Posts by Programming Language (raw)")
+plt.legend(); plt.tight_layout(); plt.savefig("posts_raw.png"); plt.close()
+plt.figure(figsize=(12,6))
+for col in smooth.columns: plt.plot(smooth.index, smooth[col], label=col)
+plt.xlabel("Date"); plt.ylabel("Posts (6-month rolling mean)"); plt.title("Posts by Programming Language (smoothed)")
+plt.legend(); plt.tight_layout(); plt.savefig("posts_smoothed.png"); plt.close()
+print("Saved posts_raw.png, posts_smoothed.png and pivot.csv")

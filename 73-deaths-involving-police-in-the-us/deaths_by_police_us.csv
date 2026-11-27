@@ -1,0 +1,31 @@
+Date,Name,Age,Gender,Race,Signs of Mental Illness,Threat Level,Flee,Body Camera
+2015-01-02,Sample Person 01,53,Male,Asian,False,attack,Not fleeing,False
+2015-01-02,Sample Person 02,47,Male,White,False,attack,Not fleeing,False
+2015-01-03,Sample Person 03,23,Male,Black,False,attack,Not fleeing,True
+2015-01-04,Sample Person 04,32,Male,White,True,attack,Not fleeing,False
+2015-01-04,Sample Person 05,38,Male,Black,False,attack,Car,False
+2015-01-06,Sample Person 06,51,Male,Hispanic,False,attack,Not fleeing,False
+2015-01-07,Sample Person 07,22,Male,White,False,attack,Foot,True
+2015-01-08,Sample Person 08,29,Female,White,True,other,Not fleeing,False
+2015-01-09,Sample Person 09,44,Male,Black,False,attack,Not fleeing,False
+2015-01-10,Sample Person 10,35,Male,Hispanic,False,undetermined,Not fleeing,False
+2015-01-11,Sample Person 11,19,Male,Black,False,attack,Car,True
+2015-01-12,Sample Person 12,60,Male,White,False,attack,Not fleeing,False
+2015-01-14,Sample Person 13,27,Male,Native American,False,attack,Not fleeing,False
+2015-01-15,Sample Person 14,41,Male,White,True,attack,Not fleeing,True
+2015-01-16,Sample Person 15,33,Female,Black,False,other,Not fleeing,False
+2015-01-18,Sample Person 16,25,Male,Hispanic,False,attack,Foot,False
+2015-01-20,Sample Person 17,48,Male,White,False,attack,Not fleeing,False
+2015-01-21,Sample Person 18,31,Male,Black,True,attack,Not fleeing,True
+2015-01-22,Sample Person 19,56,Male,Asian,False,attack,Not fleeing,False
+2015-01-24,Sample Person 20,20,Male,White,False,attack,Car,False
+2015-01-25,Sample Person 21,39,Male,Hispanic,False,other,Not fleeing,False
+2015-01-27,Sample Person 22,45,Male,Black,False,attack,Not fleeing,True
+2015-01-28,Sample Person 23,28,Female,Hispanic,True,attack,Not fleeing,False
+2015-01-29,Sample Person 24,52,Male,White,False,attack,Not fleeing,False
+2015-02-01,Sample Person 25,24,Male,Black,False,attack,Foot,False
+2015-02-02,Sample Person 26,37,Male,White,False,undetermined,Not fleeing,True
+2015-02-03,Sample Person 27,43,Male,Native American,True,attack,Not fleeing,False
+2015-02-05,Sample Person 28,30,Male,Hispanic,False,attack,Car,False
+2015-02-06,Sample Person 29,,Male,Unknown,False,attack,Not fleeing,False
+2015-02-08,Sample Person 30,26,Male,Black,False,attack,Not fleeing,True

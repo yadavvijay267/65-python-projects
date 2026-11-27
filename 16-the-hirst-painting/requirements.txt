@@ -1,0 +1,4 @@
+# Optional only: needed solely if you uncomment the colorgram
+# extraction block in main.py to pull colours from your own image.
+# The default built-in palette runs with no third-party packages.
+colorgram.py==1.2.0

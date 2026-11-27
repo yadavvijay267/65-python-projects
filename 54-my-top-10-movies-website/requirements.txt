@@ -1,0 +1,6 @@
+flask
+bootstrap-flask
+flask-sqlalchemy
+flask-wtf
+requests
+python-dotenv

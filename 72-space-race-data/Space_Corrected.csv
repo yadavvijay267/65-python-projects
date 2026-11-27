@@ -1,0 +1,31 @@
+Organisation,Location,Date,Detail,Status Rocket,Rocket,Status Mission
+RVSN USSR,"Tyuratam Missile and Space Complex, Kazakhstan",1957-10-04,"Sputnik 1 | Sputnik-1",StatusRetired,Sputnik 8K71PS,Success
+RVSN USSR,"Tyuratam Missile and Space Complex, Kazakhstan",1957-11-03,"Sputnik 2 | Sputnik-2",StatusRetired,Sputnik 8K71PS,Success
+US Navy,"Cape Canaveral, USA",1957-12-06,"Vanguard TV3 | Vanguard",StatusRetired,Vanguard,Failure
+JPL,"Cape Canaveral, USA",1958-02-01,"Explorer 1 | Juno I",StatusRetired,Juno I,Success
+RVSN USSR,"Tyuratam Missile and Space Complex, Kazakhstan",1959-01-02,"Luna 1 | Luna-1",StatusRetired,Luna 8K72,Success
+NASA,"Cape Canaveral, USA",1959-02-28,"Discoverer 1 | Thor Agena A",StatusRetired,Thor Agena A,Success
+RVSN USSR,"Tyuratam Missile and Space Complex, Kazakhstan",1961-04-12,"Vostok 1 | Vostok-K (first human in space)",StatusRetired,Vostok-K,Success
+NASA,"Cape Canaveral, USA",1961-05-05,"Mercury-Redstone 3 | Freedom 7",StatusRetired,Redstone MRLV,Success
+NASA,"Cape Canaveral, USA",1962-02-20,"Mercury-Atlas 6 | Friendship 7",StatusRetired,Atlas LV-3B,Success
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1963-06-16,"Vostok 6 | Vostok-K (first woman in space)",StatusRetired,Vostok-K,Success
+NASA,"Cape Canaveral, USA",1965-03-23,"Gemini 3 | Titan II GLV",StatusRetired,Titan II GLV,Success
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1965-03-18,"Voskhod 2 | Voskhod (first spacewalk)",StatusRetired,Voskhod,Success
+NASA,"Kennedy Space Center, USA",1966-06-03,"Gemini 9A | Titan II GLV",StatusRetired,Titan II GLV,Success
+NASA,"Kennedy Space Center, USA",1967-01-27,"Apollo 1 | Saturn IB (pad fire)",StatusRetired,Saturn IB,Failure
+NASA,"Kennedy Space Center, USA",1968-12-21,"Apollo 8 | Saturn V",StatusRetired,Saturn V,Success
+NASA,"Kennedy Space Center, USA",1969-07-16,"Apollo 11 | Saturn V (first Moon landing)",StatusRetired,Saturn V,Success
+NASA,"Kennedy Space Center, USA",1969-11-14,"Apollo 12 | Saturn V",StatusRetired,Saturn V,Success
+NASA,"Kennedy Space Center, USA",1970-04-11,"Apollo 13 | Saturn V",StatusRetired,Saturn V,Partial Failure
+RVSN USSR,"Baikonur Cosmodrome, Kazakhstan",1971-04-19,"Salyut 1 | Proton-K (first space station)",StatusRetired,Proton-K,Success
+NASA,"Kennedy Space Center, USA",1973-05-14,"Skylab 1 | Saturn V",StatusRetired,Saturn V,Success
+NASA,"Kennedy Space Center, USA",1981-04-12,"STS-1 | Space Shuttle Columbia",StatusRetired,Space Shuttle,Success
+ESA,"Kourou, French Guiana",1985-07-02,"Ariane 1 | Giotto",StatusRetired,Ariane 1,Success
+NASA,"Kennedy Space Center, USA",1986-01-28,"STS-51-L | Space Shuttle Challenger",StatusRetired,Space Shuttle,Failure
+NASA,"Kennedy Space Center, USA",1990-04-24,"STS-31 | Hubble Space Telescope deployment",StatusRetired,Space Shuttle,Success
+Roscosmos,"Baikonur Cosmodrome, Kazakhstan",1998-11-20,"Proton-K | Zarya (first ISS module)",StatusRetired,Proton-K,Success
+ESA,"Kourou, French Guiana",2003-09-27,"Ariane 5 | SMART-1",StatusActive,Ariane 5,Success
+SpaceX,"Cape Canaveral, USA",2010-06-04,"Falcon 9 maiden flight | Dragon demo",StatusActive,Falcon 9,Success
+SpaceX,"Kennedy Space Center, USA",2020-05-30,"Crew Dragon Demo-2 | Falcon 9 (first crewed SpaceX flight)",StatusActive,Falcon 9,Success
+ISRO,"Sriharikota, India",2023-07-14,"Chandrayaan-3 | LVM3",StatusActive,LVM3,Success
+CNSA,"Wenchang, China",2020-07-23,"Tianwen-1 | Long March 5",StatusActive,Long March 5,Success

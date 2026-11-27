@@ -1,0 +1,1 @@
+Hello! This is a sample text file for the Text to Speech project. Python makes learning to code fun, one project at a time.
