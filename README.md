@@ -4,8 +4,6 @@
 </h1>
 
 
-![100-days-of-code](https://github.com/bicky007/100-python-projects/assets/128511616/472fbc68-3ab4-43d5-9979-a11ae0dc0e71)
-
 Most projects ideas come from the Udemy course: [100 Days of Code: The Complete Python Pro Bootcamp](https://www.udemy.com/course/100-days-of-code/)
 
 
